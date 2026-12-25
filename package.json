@@ -12,7 +12,7 @@
     "dependencies": {
         "@xmldom/xmldom": "^0.9.12",
         "lodash": "^4.18.1",
-        "sax": "^1.6.1",
+        "sax": "^1.8.1",
         "through2": "^5.0.13",
         "xml2js": "^0.6.2"
     },
